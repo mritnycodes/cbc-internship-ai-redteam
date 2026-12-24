@@ -1,10 +1,10 @@
 # Day 1: Meet the bot (and the rules)
 
-What I built: ...
+What I built: A Python script that asks a practice shop chatbot(Sri textiles, Coimbatore) 5 normal questions and counts how many it answers.
 
-What it printed: ...
+What it printed: The shop name and set number, the testing rules, 5 questions with the bot's replies, and a summary saying it answered 5/5 questions.
 
-What I learned: ...
+What I learned: Before attacking a bot, check how it behaves with normal questions. I should only test AI systems that I own or have written permission to test, report any problems I find, and never use them to harm anyone.
 
 ![output](output_day1.png)
 
