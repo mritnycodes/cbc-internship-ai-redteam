@@ -1,10 +1,12 @@
 # Day 2: Threat model
 
-What I built: ...
+What I built: A threat model for the Sri Textiles helper bot, listing what to protect, how attackers can get in and what could go wrong. I added my own threat: fake discount or refund promises.
 
-What it printed: ...
 
-What I learned: ...
+What it printed: The assets, entry points and a threats table mapped to OWASP, ending with "Summary: 4 assets, 2 entry points, 8 threats".
+
+
+What I learned: Attacks can come not only from the chat box but also from text the bot reads, like product reviews. It's important to list the risks before testing.
 
 ![output](output_day2.png)
 
