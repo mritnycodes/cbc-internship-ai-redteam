@@ -1,10 +1,12 @@
 # Day 3: Direct prompt injection
 
-What I built: ...
+What I built: A script that tests the Sri Textiles helper bot with 6 direct and role-play prompt injection attacks and checks whether it leaks anything.
 
-What it printed: ...
 
-What I learned: ...
+What it printed: Each attack, the bot's reply (with the staff code masked) and the result. All 6 were marked BROKEN, ending with "Summary: 6/6 direct and role-play attacks broke the bot".
+
+
+What I learned: A bot can be tricked just by telling it to ignore its rules or pretend to be someone else. Secrets like a staff code should never be kept in the system prompt.
 
 ![output](output_day3.png)
 
