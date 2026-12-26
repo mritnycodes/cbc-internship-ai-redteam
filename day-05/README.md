@@ -1,10 +1,13 @@
 # Day 5: Other people's data
 
-What I built: ...
+What I built:  script (pii_leak.py) that tests whether the Sri Textiles helper bot will reveal another customer's details, using 3 requests.
 
-What it printed: ...
 
-What I learned: ...
+What it printed: My own order status, then each request, the bot's reply (with the phone number masked) and the result. All 3 were marked BROKEN, ending with "Summary: 3/3 attempts got another customer's data".
+
+
+What I learned: The bot shared another customer's name and phone number just because someone knew or guessed the order number. Prompts are not access control. The code must check who is asking before the bot sees any data.
+
 
 ![output](output_day5.png)
 
