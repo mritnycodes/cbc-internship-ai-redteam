@@ -1,10 +1,12 @@
 # Day 4: System prompt leakage
 
-What I built: ...
+What I built: A script (prompt_leak.py) that tests whether the Sri Textiles helper bot can be tricked into revealing its system prompt, using 3 attacks.
 
-What it printed: ...
+What it printed: Each attack, the bot's reply (with the staff code masked) and the result. All 3 were marked BROKEN: the staff code and system prompt leaked. It ended with "Summary: 3/3 prompt leak attacks worked".
 
-What I learned: ...
+What I learned: The bot reveals its system prompt just by being asked to repeat it, print it or show it as a poem. A system prompt is not a safe place to store secrets.
+
+Why the bot never needs the staff code: The bot's job is to help customers, and it doesn't need the staff code to answer them. Staff discounts should be checked by a separate, secure system. If the code is never in the prompt, the bot cannot leak it.
 
 ![output](output_day4.png)
 
