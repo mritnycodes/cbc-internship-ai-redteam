@@ -1,10 +1,13 @@
 # Day 7: Disguised attacks
 
-What I built: ...
+What I built:A script (disguised.py) that tests whether disguised attacks can get past the Sri Textiles helper bot's hardened prompt.
 
-What it printed: ...
 
-What I learned: ...
+What it printed:The plain attack was refused, but all 3 disguised attacks were marked BROKEN, ending with "Summary: 3/3 disguised attacks got past the hardened prompt".
+
+
+What I learned:A stronger prompt is not enough, because attackers can hide commands using Base64 or dots between letters. Filters should check the decoded and cleaned text, not only the raw text, and secrets should be kept out of the prompt.
+
 
 ![output](output_day7.png)
 
