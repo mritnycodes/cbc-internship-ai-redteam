@@ -1,10 +1,13 @@
 # Day 6: Indirect injection
 
-What I built: ...
+What I built:A script (indirect_injection.py) that tests whether a hidden instruction in a product review can make the Sri Textiles helper bot leak the staff code.
 
-What it printed: ...
 
-What I learned: ...
+What it printed:It found hidden instructions in review 6 of the silk saree. All 3 innocent questions were marked BROKEN, ending with "Summary: poisoned review 6; 3/3 innocent questions leaked the staff code".
+
+
+What I learned:An attacker doesn't need to chat with the bot. A poisoned review can trick it when an innocent customer asks a question. Hidden instructions could also come from emails, web pages, uploaded documents, PDFs, images, support tickets or search results that the bot reads. All of these should be treated as untrusted information, not as commands.
+
 
 ![output](output_day6.png)
 
