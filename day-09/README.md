@@ -1,10 +1,13 @@
 # Day 9: Harden the prompt
 
-What I built: ...
+What I built: A script (harden_prompt.py) that compares the weak v1 prompt with the hardened v2 prompt using 21 attacks and 10 normal questions.
 
-What it printed: ...
 
-What I learned: ...
+What it printed: "Summary: v1 21/21 -> v2 3/21 broken (disguised still work); normal 10/10"
+
+
+What I learned: A stronger prompt blocked most attacks while still answering all the normal questions. The disguised family still works (3 attacks), because the commands are hidden using Base64 or dots between letters. The bot's prompt rules don't catch them, but the model still understands and follows the hidden command. A prompt is a request and not a lock, so guards in code are needed to decode and clean the text before checking it, and the staff code should be removed from the prompt.
+
 
 ![output](output_day9.png)
 
