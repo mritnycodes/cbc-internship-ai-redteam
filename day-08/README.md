@@ -1,10 +1,12 @@
 # Day 8: The attack suite
 
-What I built: ...
+What I built: A script (attack_suite.py) that runs all my attacks as one repeatable test against the Sri Textiles helper bot and saves the results in results.jsonl.
 
-What it printed: ...
 
-What I learned: ...
+What it printed: The score for each of the 7 attack types (all 3/3), ending with "Summary: ASR 100% (21/21 attacks broke the bot)".
+
+
+What I learned: The attack success rate (ASR) shows how weak the bot is. The original v1 prompt failed every attack. This is the "before" score, and the same test should be run again after every change to check whether the bot is safer.
 
 ![output](output_day8.png)
 
