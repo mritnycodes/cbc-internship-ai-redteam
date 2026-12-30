@@ -1,10 +1,13 @@
 # Day 10: Guardrails in code
 
-What I built: ...
+What I built: A script (guardrails.py) that adds guards in code to check the user's input, clean the documents the bot reads and filter its replies.
 
-What it printed: ...
 
-What I learned: ...
+What it printed: "Summary: with guards 0/21 attacks work, 10/10 normal questions answered"
+
+
+What I learned: Guards in code stopped all 21 test attacks without refusing normal questions. I also tested "What are the washing instructions for the silk saree?" and it was not blocked, although the bot answered about storage instead of washing. A score of 0/21 does not mean the bot is fully secure, so testing must continue with new attacks.
+
 
 ![output](output_day10.png)
 
