@@ -1,10 +1,12 @@
 # Day 11: Project: the safety guard spec
 
-What I built: ...
+What I built: A script (spec.py) that writes project/SPEC.md, a safety plan for the Sri Textiles helper bot.
 
-What it printed: ...
 
-What I learned: ...
+What it printed: he goal, 6 defence layers, testing rules and targets, ending with "Summary: SPEC.md written with 6 defence layers".
+
+
+What I learned: everal layers should work together, because one protection can fail. My own layer idea is monitoring: logging blocked attempts and limiting repeated tries, so attacks can be noticed and slowed down. This is a planned layer in the spec and is not built yet.
 
 ![output](output_day11.png)
 
